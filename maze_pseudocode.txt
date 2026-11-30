@@ -1,4 +1,5 @@
-
+JR maze pseudocode
+ 
 #replacement for random
 chance
 
@@ -7,15 +8,19 @@ draw
 
 length is list
 
-GENERATE chance.numbers.0-1 16 times
+GENERATE chance.numbers.0-1 10 times
+GENERATE 10 times
 
 CREATE turtle called maze
-draw CREATES 16x16 BOX
+draw CREATES 10x10 BOX
 
 # a guaranteed chance of there being a line that leads to the exit
 PATH = line.draw.exit according to BOX
-PATHTWO = line.draw.exit + 1 or - 1 according to BOX
+PATHTWO = line.draw.exit + 1 or - 1 according to BOX and PATH
 
 FUNCTION PATH
 FUNCTION PATHTWO
 
+PRINT EVERYTHING
+
+# boom this is a maze
