@@ -1,0 +1,47 @@
+ #JR final project pseudocode
+
+GET random
+GET counting(replacement for time)
+
+campaign_one IS FUNCTION:
+	DISPLAY(“Campaign one”)
+	DISPLAY(“Classified information: Our specialists discovered a group of online criminals that operate on the online video game: Doblox. They are known as the Bloxers. On the surface, it looks like any other video game enthusiast group, but in their online chatrooms they talk about the most despicable of crimes, although they are only words, they can be used against them. This is your first mission, do not fail the SWAT force”)
+	DISPLAY(“Your job is to sneak onto their online chatrooms as an anonymous user, and get information from their leader, who is known as ChumChappie45, and then hack ChumChappie45’s IP address to find where he is located in real life. I’m counting on you”)
+	DISPLAY(“Your username will be LawEnforcer2561”)
+	count(1)
+	DISPLAY(“Logging in”)
+	count(1)
+	DISPLAY(...)
+	count(1)
+	DISPLAY(“Breach successful)
+	count(3)
+	DISPLAY(“Lizard23: So there I was, looking at the police officer, knowing full well about what I had in the car. Not a single drop of sweat”)
+	count(5)
+	DISPLAY(“Bombowampa9: dang bro, i bet that was insane”)
+	count(3)
+	DISPLAY(“Lizard23: Ik bro”)
+	count(3)
+	DISPLAY(“Bombowampa9: hey wait theres a newbie in here)
+	count(4)
+	DISPLAY(“Lizard23: Hey newbie what are ya doing in here”)
+	DISPLAY(“1: “oh i just stumbled on dis gc”. 2: “i heard about yall on doblox”)
+	Question_one is input(“Responce: “)
+	IF question_one is “1”:
+		DISPLAY(“Lizard23: Oh dang, well welcome to the Bloxers! Read our terms and conditions in the server description, and you'll get started!)
+    ELIF question_one is "2":
+        DISPLAY("Lizard23: ) 	
+	
+	
+	
+	
+	
+	
+Loop:
+	DISPLAY(“Welcome to SWAT simulator”)
+	GET customize_stats from user
+	GET campaign_choice from user(“Which campaign would you like to do”)
+CHOOSE campaign from campaign_choice from user
+
+IF campaign_choice is campaign one:
+DEPLOY campaign_one
+	
