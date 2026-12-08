@@ -25,12 +25,33 @@ campaign_one IS FUNCTION:
 	count(4)
 	DISPLAY(“Lizard23: Hey newbie what are ya doing in here”)
 	DISPLAY(“1: “oh i just stumbled on dis gc”. 2: “i heard about yall on doblox”)
-	Question_one is input(“Responce: “)
+	Question_one is input(“Response: “)
 	IF question_one is “1”:
+		count(5)
 		DISPLAY(“Lizard23: Oh dang, well welcome to the Bloxers! Read our terms and conditions in the server description, and you'll get started!)
     ELIF question_one is "2":
-        DISPLAY("Lizard23: ) 	
-	
+		count(5)
+        DISPLAY("Lizard23: Ok, I'm gonna private chat with bombo I'll brb)
+		DISPLAY("Quick, hack onto their private chatroom!")
+		DISPLAY(""Private chatroom accesed)
+		count(3)
+		DISPLAY("Logging in")
+		DISPLAY("Lizard23: We gotta be careful about what we do, he's not trustworthy if he found out that way")
+		count(4)
+		DISPLAY("Bombowampa9: ik, we gotta be carefull abt this, we cant let him know what were hiding")
+		count(3)
+		DISPLAY("Lizard23: Should I call the boss?")
+		count(4)
+		DISPLAY("Bombowampa9: you know he wont like that")
+		count(3)
+		DISPLAY("Lizard23: Let's go back to the main chatroom)
+		DISPLAY(Take a screenshot!)
+		DISPLAY(*screenshot taken*)
+		DISPLAY("Logging back into chatroom")
+		count(2)
+		DISPLAY("Lizard23: Are you still there? Yeah, there you are")
+		DISPLAY("Bombowampa9: ok so basically your part of the group now, you have to agree to everything we say ok?")
+
 	
 	
 	
