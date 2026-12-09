@@ -1,4 +1,4 @@
- #JR final project pseudocode
+#JR final project pseudocode
 
 GET random
 GET counting(replacement for time)
@@ -6,8 +6,7 @@ GET counting(replacement for time)
 campaign_one IS FUNCTION:
 	DISPLAY(“Campaign one”)
 	DISPLAY(“Classified information: Our specialists discovered a group of online criminals that operate on the online video game: Doblox. They are known as the Bloxers. On the surface, it looks like any other video game enthusiast group, but in their online chatrooms they talk about the most despicable of crimes, although they are only words, they can be used against them. This is your first mission, do not fail the SWAT force”)
-	DISPLAY(“Your job is to sneak onto their online chatrooms as an anonymous user, and get information from their leader, who is known as ChumChappie45, and then hack ChumChappie45’s IP address to find where he is located in real life. I’m counting on you”)
-	DISPLAY(“Your username will be LawEnforcer2561”)
+	DISPLAY(“Your job is to sneak onto their online chatrooms as an anonymous user, and get information from their leader, who is known as ChumChappie45, and then hack ChumChappie45’s IP address to find where he is located in real life, or find another way of finding his location. I’m counting on you”)
 	count(1)
 	DISPLAY(“Logging in”)
 	count(1)
@@ -29,11 +28,51 @@ campaign_one IS FUNCTION:
 	IF question_one is “1”:
 		count(5)
 		DISPLAY(“Lizard23: Oh dang, well welcome to the Bloxers! Read our terms and conditions in the server description, and you'll get started!)
+		DISPLAY(TERMS AND CONDITIONS: Whatever you do, if ChumChappie45 tells you to do anything, you must do it, and nothing that happens in here can be heard outside of here.”)
+		DISPLAY(“Logging back onto the server”)
+		DISPLAY(“Lizard23: So, you’re all caught up!”)
+		count(3)
+		DISPLAY(“Bombowampa9: you better follow it! or else!”)
+		count(3)
+		DISPLAY(“Lizard23: Dude, we’re not gonna do anything to them”)
+		count(3)
+		DISPLAY(“Bombowampa9:if they mess up, theyll be speaking with the boss!”)
+		count(3)
+		DISPLAY(ChumChappie45 is logging into the server”)
+		count(2)
+		DISPLAY(“Lizard23: Quick, the boss is logging on!”)
+		count(2)
+		DISPLAY(“ChumChappie45: Sup losers! What’s this guy doing here?”)
+		count(3)
+		DISPLAY(“Bombowampa9: hes a newbie”)
+		count(2)
+		DISPLAY(“ChumChappie45: Well, whatever, I don’t care, anyway, we have to talk guys, not you newbie, you stay here.”)
+		DISPLAY(Quick, hack into their private chat!”)
+		count(2)
+		DISPLAY(“Logging in”)
+		count(3)
+		DISPLAY(“ChumChappie45: We gotta cover this up from the feds, we’ll get locked up for life if they find out what we’re planning to do.”)
+		count(2)
+		DISPLAY(“Lizard23: Got it boss”)
+		count(2)
+		DISPLAY(“Bombowampa9: and what about the newbie?”)
+		count(2)
+		DISPLAY(“ChumChappie45: Don’t let em’ know what we’re up to, stall, I have suspicions of them. Bring weapons to the rendezvous just in case.”)
+		DISPLAY(Hack into his IP address!”)
+		DISPLAY(“Welp, we got em’. The leaders’ IP address directed you to Downtown Kansas City, however, they did bring weapons, and because they were suspicious, they managed to shoot down two of your men and leave them seriously wounded before they were arrested. Three points.)
+		
+		
+		
+		
+		
+		
+		
+
     ELIF question_one is "2":
 		count(5)
         DISPLAY("Lizard23: Ok, I'm gonna private chat with bombo I'll brb)
 		DISPLAY("Quick, hack onto their private chatroom!")
-		DISPLAY(""Private chatroom accesed)
+		DISPLAY(""Private chatroom accessed)
 		count(3)
 		DISPLAY("Logging in")
 		DISPLAY("Lizard23: We gotta be careful about what we do, he's not trustworthy if he found out that way")
@@ -51,6 +90,40 @@ campaign_one IS FUNCTION:
 		count(2)
 		DISPLAY("Lizard23: Are you still there? Yeah, there you are")
 		DISPLAY("Bombowampa9: ok so basically your part of the group now, you have to agree to everything we say ok?")
+		DISPLAY(“You stall for a couple of months, until one day, the leader, ChumChappie45 calls you for an interview”)
+		count(3)
+		DISPLAY(“Logging onto private chatroom)
+		count(2)
+		DISPLAY(“Connected”)
+		count(2)
+		DISPLAY(“ChumChappie45: So, your the new guy?”)
+		Question_two is input(Response: 1:”yup thats me” 2: “ive actually been here for five months”)
+		IF question_two is 1:
+			DISPLAY(“Ah, so nice to finally meet you. Anyway, I have a mission for you. Go to 400th street in Downtown Kansas City in 2 weeks, that’s the main base, you are gonna distribute some chedda cheese! Good luck, and I’ll see you there”)
+		count(2)
+		DISPLAY(“Logging off”)
+		count(3)
+		DISPLAY(“Boom, busted. 2 weeks later, the gang is unsuspecting of a SWAT attack, no one in your team gets injured, the mission is successful. The identities are revealed as follows: Lizard23: Harrison Hanks, Bombowampa9: Stewart Gudmunson, and ChumChappie45: Buster O’Malley. Gudmunson expressed feelings of “knowing that that fat chud was a fed”. Full points, 5 points awarded.”)
+	ELIF question_two is 2:
+		DISPLAY(“ChumChappie45: Uh-huh, well, you need to meet us at 400th street in Downtown Kansas City in 2 weeks, that’s the main base, you’ve gotta do something that may or may not get you in trouble with the feds, see ya there.”)
+		DISPLAY(“Got em’. However, they grow suspicious of you, and they bring weapons just in case. One of the officers on the job gets injured on the job, and you’ll have to carry on for a while without him. Overall, ok job, 4 points.”)
+
+Campaign_two is function:
+LOOP:
+	DISPLAY(“A politician named Johnson Van Pelt has recently been accused of grand theft from his workers, and tax evasion. Your job is to send in a drone in his house and find some dirt on his hands. He will be absent for the time you are there, and will return after around 45 minutes, each turn takes a minute, good luck.”)
+	DISPLAY(“Drone landed in Kitchen, walking mode activated.”)
+	Decision_one is input(“Turn right to first bedroom, move forward to bathroom, or move left to pantry?”)
+	IF Decision_one is “Right”:
+		DISPLAY(“You are now in Van Pelt’s bedroom, you search and only find a copy of the declaration of independence, a picture of Van Pelt’s wife, and a flip phone, but it has no battery. You take the sim card from the flip phone.”)
+		Decision_rightone is input("Turn backwards to the Kitchen or right to the closet?")
+		IF Decision_rightone is "Backwards":
+		RETURN
+		ELIF Decision_rightone is "Right:
+		DISPLAY("You go into the closet, and you find more evidence regarding the Haiti deal, and you find a code for a vault, but you can't find a vault. Maybe its somewhere else inside the house")
+	ELIF Decision_one is “Forward”:
+		DISPLAY(“You are in the bathroom, you only find that the bathroom was left unflushed, yuck.”)
+	ELIF Decision_one is “Left”:
+		DISPLAY(“You look really hard, and find some letters hidden in a secret compartment of the pantry talking about a deal in Haiti, you extract this for evidence.”)
 
 	
 	
@@ -63,6 +136,9 @@ Loop:
 	GET campaign_choice from user(“Which campaign would you like to do”)
 CHOOSE campaign from campaign_choice from user
 
-IF campaign_choice is campaign one:
+IF campaign_choice is campaign_one:
 DEPLOY campaign_one
+ELIF campaign_choice is campaign_two:
+DEPLOY campaign_two
+ELIF
 	
